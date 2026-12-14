@@ -17,3 +17,6 @@ node examples/demo.mjs
 ```
 
 MIT.
+
+## Licensing transition (14 December 2026)
+The existing MIT grant remains in force for previously licensed material. New, separately identified REHT-owned additions default to [RSAL 1.0](LICENSE-RSAL.txt), which permits free internal commercial use by up to two human users and requires a commercial license from the third. AI agents do not count. No contributor rights are claimed or changed. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
